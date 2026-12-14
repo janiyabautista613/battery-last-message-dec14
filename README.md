@@ -1,5 +1,9 @@
 # Battery Last Message
 
+[![make.fun](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-battery-is-at-1-82524f61.svg)](https://make.fun/competitions/u-nenkmaulana98-ops-one-line-your-battery-is-at-1-82524f61)
+[![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-battery-is-at-1-82524f61/janiyabautista613/battery-last-message-dec14/rank.svg)](https://make.fun/competitions/u-nenkmaulana98-ops-one-line-your-battery-is-at-1-82524f61)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-battery-is-at-1-82524f61/janiyabautista613/battery-last-message-dec14/reward.svg)](https://make.fun/competitions/u-nenkmaulana98-ops-one-line-your-battery-is-at-1-82524f61)
+
 [![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-black)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-battery-is-at-1-82524f61)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3-blue.svg)](main.py)
